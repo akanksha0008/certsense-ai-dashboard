@@ -1,0 +1,9 @@
+{
+  "/api/debug/route": "app/api/debug/route.js",
+  "/(dashboard)/certificates/page": "app/(dashboard)/certificates/page.js",
+  "/(dashboard)/integrations/page": "app/(dashboard)/integrations/page.js",
+  "/(dashboard)/domains/page": "app/(dashboard)/domains/page.js",
+  "/(dashboard)/analytics/page": "app/(dashboard)/analytics/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(dashboard)/certificate/[id]/page": "app/(dashboard)/certificate/[id]/page.js"
+}

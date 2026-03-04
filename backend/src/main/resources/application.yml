@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: certsense-backend
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info"
+
+openai:
+  api:
+    key: "" # set via environment variable OPENAI_API_KEY or override here (not recommended for production)
+  model: "gpt-4.1-mini"
+
